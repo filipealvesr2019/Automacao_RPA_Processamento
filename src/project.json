@@ -5,8 +5,8 @@
   "main": "Main.xaml",
   "dependencies": {
     "UiPath.System.Activities": "[26.10.1]",
-    "UiPath.Excel.Activities": "[2.22.0]",
-    "UiPath.UIAutomation.Activities": "[24.10.3]"
+    "UiPath.Excel.Activities": "[2.22.1-preview]",
+    "UiPath.UIAutomation.Activities": "[23.10.3]"
   },
   "webServices": [],
   "entitiesStores": [],
