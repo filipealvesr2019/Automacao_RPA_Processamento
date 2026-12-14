@@ -46,8 +46,8 @@
   </TextExpression.ReferencesForImplementation>
   <Sequence sap2010:Annotation.AnnotationText="Automação RPA: Leitura de Pedidos_Input.xlsx, Auditoria de Regras de Negócio, Cadastro no Nexus ERP e Geração do Relatório de Auditoria." DisplayName="Fluxo Principal - Processamento de Pedidos" sap:VirtualizedContainerService.HintSize="600,1200" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
-      <Variable x:TypeArguments="x:String" Default="Data\Input\Pedidos_Input.xlsx" Name="caminhoPlanilhaEntrada" />
-      <Variable x:TypeArguments="x:String" Default="Data\Output\Relatorio_Processamento.xlsx" Name="caminhoRelatorioSaida" />
+      <Variable x:TypeArguments="x:String" Default="..\tests\data\Pedidos_Input_300.xlsx" Name="caminhoPlanilhaEntrada" />
+      <Variable x:TypeArguments="x:String" Default="..\data\output\Relatorio_Processamento.xlsx" Name="caminhoRelatorioSaida" />
       <Variable x:TypeArguments="x:String" Default="http://localhost:8080" Name="urlNexusERP" />
       <Variable x:TypeArguments="sd:DataTable" Name="dtPedidos" />
       <Variable x:TypeArguments="sd:DataTable" Name="dtConsolidado" />
